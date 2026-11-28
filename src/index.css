@@ -1,0 +1,142 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #243447;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+:root {
+  color-scheme: light;
+  --app-bg: #f5f7fb;
+  --surface: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+  --input-bg: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #0f172a;
+  --surface: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #334155;
+  --input-bg: #334155;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] select {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .admin-layout,
+:root[data-theme="dark"] .instructor-layout {
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+:root[data-theme="dark"] .admin-main,
+:root[data-theme="dark"] .admin-panel,
+:root[data-theme="dark"] .admin-topbar,
+:root[data-theme="dark"] .admin-welcome,
+:root[data-theme="dark"] .admin-modal,
+:root[data-theme="dark"] .admin-stat {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .admin-table th,
+:root[data-theme="dark"] .admin-overview-grid > div {
+  background: #273449;
+  color: var(--text-primary);
+}
+
+:root[data-theme="dark"] .admin-table td,
+:root[data-theme="dark"] .admin-pending-item,
+:root[data-theme="dark"] .admin-moderation-card {
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .admin-table td strong,
+:root[data-theme="dark"] .admin-section-heading h2,
+:root[data-theme="dark"] .admin-section-heading h3,
+:root[data-theme="dark"] .admin-welcome h2 {
+  color: var(--text-primary);
+}
+
+:root[data-theme="dark"] .admin-search {
+  background: var(--input-bg);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .admin-search input {
+  background: transparent;
+}
+
+:root[data-theme="dark"] .admin-modal input,
+:root[data-theme="dark"] .admin-modal select,
+:root[data-theme="dark"] .admin-toolbar select {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .admin-approval-card,
+:root[data-theme="dark"] .admin-analytics-cards > div {
+  background: var(--surface);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .admin-approval-info h3,
+:root[data-theme="dark"] .admin-moderation-heading h3 {
+  color: var(--text-primary);
+}
+
+:root[data-theme="dark"] .admin-approval-info p,
+:root[data-theme="dark"] .admin-moderation-card > p {
+  color: var(--text-secondary);
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.theme-toggle:hover {
+  opacity: 0.8;
+}

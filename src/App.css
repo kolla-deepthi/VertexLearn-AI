@@ -1,0 +1,315 @@
+
+.auth-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+}
+
+.auth-left {
+  background: linear-gradient(145deg, #142b50, #245b87);
+  color: white;
+  padding: 45px 9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand,
+.mobile-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.hero-content {
+  max-width: 530px;
+  margin: auto 0;
+}
+
+.hero-tag {
+  color: #8ed9ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: clamp(36px, 4vw, 54px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.hero-content p {
+  color: #d4e3f1;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.hero-features {
+  margin-top: 35px;
+  display: grid;
+  gap: 17px;
+  color: #e5f3ff;
+}
+
+.copyright {
+  color: #c1d2e2;
+  font-size: 13px;
+}
+
+.auth-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-card h2 {
+  font-size: 30px;
+  color: #183451;
+  margin-bottom: 9px;
+}
+
+.auth-subtitle {
+  color: #788697;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.mobile-brand {
+  display: none;
+  color: #245b87;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 21px;
+}
+
+.form-group label {
+  display: block;
+  color: #35465a;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #dce3eb;
+  border-radius: 9px;
+  padding: 0 14px;
+  height: 51px;
+  color: #8291a2;
+}
+
+.input-wrapper:focus-within {
+  border-color: #286b9d;
+}
+
+.input-wrapper input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+
+.form-group select {
+  width: 100%;
+  height: 51px;
+  border: 1px solid #dce3eb;
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #35465a;
+  background: white;
+}
+
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #8291a2;
+  cursor: pointer;
+  display: flex;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-top: -8px;
+  margin-bottom: 23px;
+}
+
+.forgot-password a {
+  color: #286b9d;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.submit-button {
+  width: 100%;
+  height: 52px;
+  background: #245b87;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-button:hover {
+  background: #173f65;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 27px;
+  color: #788697;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  border: none;
+  background: transparent;
+  color: #286b9d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .auth-container {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .mobile-brand {
+    display: flex;
+  }
+
+  .auth-right {
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+}
+
+/* ==================================
+   LOGIN PAGE LAYOUT FIX
+================================== */
+
+.auth-container {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  overflow-x: hidden;
+  background: #ffffff;
+  color: #243447;
+  color-scheme: light;
+}
+
+.auth-left,
+.auth-right {
+  min-width: 0;
+  width: 100%;
+}
+
+.auth-left {
+  padding: 45px clamp(24px, 5vw, 80px);
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 530px;
+  min-width: 0;
+}
+
+.hero-content h1 {
+  overflow-wrap: break-word;
+}
+
+.auth-right {
+  padding: 40px clamp(20px, 4vw, 60px);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+}
+
+/* ==================================
+   LOGIN INPUT COLOUR FIX
+================================== */
+
+.auth-container .input-wrapper {
+  background: #ffffff;
+  border-color: #dce3eb;
+}
+
+.auth-container .input-wrapper input {
+  background: transparent !important;
+  color: #243447 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.auth-container .input-wrapper input::placeholder {
+  color: #8291a2 !important;
+}
+
+.auth-container .form-group select {
+  background: #ffffff !important;
+  color: #35465a !important;
+}
+
+.auth-container .form-group label {
+  color: #35465a;
+}
+
+.auth-container .auth-card h2 {
+  color: #183451;
+}
+
+/* ==================================
+   RESPONSIVE LOGIN PAGE
+================================== */
+
+@media (max-width: 800px) {
+  .auth-container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1100px) {
+  .auth-left {
+    padding: 35px 28px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+}
